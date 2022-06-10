@@ -1,3 +1,3 @@
-## Welcome to the pyworxcloud wiki!
+Welcome to the pyworxcloud wiki!
 
 Here I'll try to keep the documentation up-to-date, as well as I can.
