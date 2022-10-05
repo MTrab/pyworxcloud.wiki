@@ -7,4 +7,3 @@ Here I'll try to keep the documentation up-to-date, as well as I can.
 * Worx Landroid
 * Kress (Untested)
 * Landxcape
-* Aldi Ferrex (Untested)
